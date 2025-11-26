@@ -13,5 +13,8 @@ DriversHunterWindowsCatalog is an app that searches the Microsoft Update Catalog
 ### Requirements
 It's developed in C# so you need at least .NET Framework 4.7.2
 
+### Where to run it?
+Inside a VM in a controlled environment
+
 
 <img src="https://i.postimg.cc/RVgqkCgL/Screenshot-From-2025-11-26-16-40-46.png">
